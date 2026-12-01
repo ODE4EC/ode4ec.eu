@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-30",
+  "host": "ode4ec.eu",
+  "sampleInterval": 1,
+  "pages": {
+    "/": {
+      "views": 19,
+      "visits": 14
+    },
+    "/projects/ams/": {
+      "views": 6,
+      "visits": 3
+    },
+    "/news/posts/2026-10-29-hipeac-call": {
+      "views": 5,
+      "visits": 3
+    },
+    "/about": {
+      "views": 3,
+      "visits": 0
+    },
+    "/events/": {
+      "views": 3,
+      "visits": 0
+    },
+    "/projects/": {
+      "views": 3,
+      "visits": 1
+    },
+    "/about/": {
+      "views": 3,
+      "visits": 0
+    },
+    "/events/posts/2027-01-19-hipeac": {
+      "views": 3,
+      "visits": 0
+    },
+    "/projects/piv/work-plan": {
+      "views": 2,
+      "visits": 0
+    },
+    "/events/posts/2026-09-11-orconf": {
+      "views": 2,
+      "visits": 1
+    },
+    "/projects/piv/": {
+      "views": 2,
+      "visits": 0
+    },
+    "/projects/ams/partners": {
+      "views": 2,
+      "visits": 1
+    },
+    "/projects/ams/news": {
+      "views": 2,
+      "visits": 0
+    },
+    "/projects/dig/": {
+      "views": 2,
+      "visits": 2
+    },
+    "/projects/piv/partners": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects": {
+      "views": 1,
+      "visits": 0
+    }
+  }
+}
