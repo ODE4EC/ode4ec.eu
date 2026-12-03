@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-02",
+  "host": "ode4ec.eu",
+  "sampleInterval": 1,
+  "pages": {
+    "/projects/ams/": {
+      "views": 23,
+      "visits": 11
+    },
+    "/": {
+      "views": 18,
+      "visits": 12
+    },
+    "/projects/ams/technology": {
+      "views": 8,
+      "visits": 0
+    },
+    "/about": {
+      "views": 6,
+      "visits": 3
+    },
+    "/projects/ams/work-plan": {
+      "views": 5,
+      "visits": 1
+    },
+    "/projects/ams/funding": {
+      "views": 5,
+      "visits": 0
+    },
+    "/projects/ams/partners": {
+      "views": 5,
+      "visits": 0
+    },
+    "/projects/ams/news": {
+      "views": 4,
+      "visits": 0
+    },
+    "/about/": {
+      "views": 3,
+      "visits": 0
+    },
+    "/news/posts/2026-10-29-hipeac-call": {
+      "views": 1,
+      "visits": 1
+    },
+    "/projects": {
+      "views": 1,
+      "visits": 0
+    },
+    "/advocacy": {
+      "views": 1,
+      "visits": 0
+    },
+    "/stats/": {
+      "views": 1,
+      "visits": 1
+    },
+    "/projects/dig/": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects/": {
+      "views": 1,
+      "visits": 0
+    }
+  }
+}
