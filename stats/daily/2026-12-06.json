@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-06",
+  "host": "ode4ec.eu",
+  "sampleInterval": 1,
+  "pages": {
+    "/projects/ams/": {
+      "views": 7,
+      "visits": 6
+    },
+    "/": {
+      "views": 3,
+      "visits": 2
+    },
+    "/projects/ams/technology": {
+      "views": 2,
+      "visits": 0
+    },
+    "/about": {
+      "views": 1,
+      "visits": 0
+    },
+    "/news/posts/2025-12-04-projects-selected": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects/piv/": {
+      "views": 1,
+      "visits": 0
+    },
+    "/events/posts/2026-04-22-date": {
+      "views": 1,
+      "visits": 1
+    },
+    "/projects/ams/partners": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects/dig/partners": {
+      "views": 1,
+      "visits": 1
+    },
+    "/projects/ams/news": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects/dig/": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects/ams/work-plan": {
+      "views": 1,
+      "visits": 0
+    },
+    "/about/": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects/piv/news": {
+      "views": 1,
+      "visits": 1
+    }
+  }
+}
