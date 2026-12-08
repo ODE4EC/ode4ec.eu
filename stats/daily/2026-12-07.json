@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-07",
+  "host": "ode4ec.eu",
+  "sampleInterval": 1,
+  "pages": {
+    "/": {
+      "views": 22,
+      "visits": 15
+    },
+    "/about": {
+      "views": 10,
+      "visits": 1
+    },
+    "/projects/ams/": {
+      "views": 9,
+      "visits": 4
+    },
+    "/projects/piv/": {
+      "views": 6,
+      "visits": 3
+    },
+    "/projects/dig/": {
+      "views": 5,
+      "visits": 1
+    },
+    "/about/": {
+      "views": 5,
+      "visits": 0
+    },
+    "/advocacy": {
+      "views": 3,
+      "visits": 1
+    },
+    "/projects/ams/news": {
+      "views": 3,
+      "visits": 0
+    },
+    "/projects/": {
+      "views": 2,
+      "visits": 0
+    },
+    "/advocacy/": {
+      "views": 2,
+      "visits": 0
+    },
+    "/projects/ams/funding": {
+      "views": 1,
+      "visits": 0
+    },
+    "/news/posts/2026-12-10-efecs-ces": {
+      "views": 1,
+      "visits": 1
+    },
+    "/projects": {
+      "views": 1,
+      "visits": 0
+    },
+    "/news/posts/2026-01-28-hipeac": {
+      "views": 1,
+      "visits": 1
+    },
+    "/events/posts/2026-01-28-hipeac": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects/ams/technology": {
+      "views": 1,
+      "visits": 1
+    },
+    "/projects/piv/funding": {
+      "views": 1,
+      "visits": 0
+    },
+    "/news/": {
+      "views": 1,
+      "visits": 0
+    }
+  }
+}
