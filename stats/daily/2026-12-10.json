@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-10",
+  "host": "ode4ec.eu",
+  "sampleInterval": 1,
+  "pages": {
+    "/": {
+      "views": 17,
+      "visits": 14
+    },
+    "/projects/ams/": {
+      "views": 7,
+      "visits": 3
+    },
+    "/projects/dig/": {
+      "views": 4,
+      "visits": 1
+    },
+    "/projects/piv/": {
+      "views": 3,
+      "visits": 1
+    },
+    "/projects/ams/partners": {
+      "views": 1,
+      "visits": 1
+    },
+    "/projects/dig/news": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects/dig/partners": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects/ams/technology": {
+      "views": 1,
+      "visits": 1
+    },
+    "/about/": {
+      "views": 1,
+      "visits": 0
+    }
+  }
+}
