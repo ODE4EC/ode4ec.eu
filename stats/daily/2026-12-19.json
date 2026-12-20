@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-19",
+  "host": "ode4ec.eu",
+  "sampleInterval": 1,
+  "pages": {
+    "/": {
+      "views": 4,
+      "visits": 3
+    },
+    "/projects/ams/": {
+      "views": 2,
+      "visits": 1
+    },
+    "/advocacy": {
+      "views": 2,
+      "visits": 0
+    },
+    "/about": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects/piv/work-plan": {
+      "views": 1,
+      "visits": 1
+    },
+    "/projects": {
+      "views": 1,
+      "visits": 0
+    },
+    "/events/posts/2026-12-03-efecs": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects/": {
+      "views": 1,
+      "visits": 0
+    },
+    "/advocacy/": {
+      "views": 1,
+      "visits": 0
+    },
+    "/about/": {
+      "views": 1,
+      "visits": 0
+    }
+  }
+}
