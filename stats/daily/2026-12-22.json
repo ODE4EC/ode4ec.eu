@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-22",
+  "host": "ode4ec.eu",
+  "sampleInterval": 1,
+  "pages": {
+    "/": {
+      "views": 14,
+      "visits": 11
+    },
+    "/projects/ams/": {
+      "views": 8,
+      "visits": 5
+    },
+    "/about": {
+      "views": 5,
+      "visits": 1
+    },
+    "/projects/": {
+      "views": 4,
+      "visits": 0
+    },
+    "/projects/ams/technology": {
+      "views": 4,
+      "visits": 0
+    },
+    "/projects/ams/partners": {
+      "views": 2,
+      "visits": 1
+    },
+    "/events/": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects/piv/work-plan": {
+      "views": 1,
+      "visits": 1
+    },
+    "/events/posts/2026-09-11-orconf": {
+      "views": 1,
+      "visits": 1
+    },
+    "/projects/ams/funding": {
+      "views": 1,
+      "visits": 0
+    },
+    "/news/posts/2026-09-14-f2f": {
+      "views": 1,
+      "visits": 1
+    },
+    "/advocacy": {
+      "views": 1,
+      "visits": 0
+    },
+    "/news/posts/MjAyNi0xMC": {
+      "views": 1,
+      "visits": 1
+    },
+    "/advocacy/": {
+      "views": 1,
+      "visits": 0
+    },
+    "/about/": {
+      "views": 1,
+      "visits": 0
+    }
+  }
+}
