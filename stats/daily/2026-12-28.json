@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-28",
+  "host": "ode4ec.eu",
+  "sampleInterval": 1,
+  "pages": {
+    "/": {
+      "views": 19,
+      "visits": 18
+    },
+    "/projects/ams/": {
+      "views": 5,
+      "visits": 3
+    },
+    "/events/": {
+      "views": 3,
+      "visits": 0
+    },
+    "/projects/piv/": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects/dig/partners": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects/dig/": {
+      "views": 1,
+      "visits": 0
+    },
+    "/projects/": {
+      "views": 1,
+      "visits": 0
+    },
+    "/events/posts/2027-01-19-hipeac": {
+      "views": 1,
+      "visits": 0
+    }
+  }
+}
