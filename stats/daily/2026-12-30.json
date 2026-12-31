@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-30",
+  "host": "ode4ec.eu",
+  "sampleInterval": 1,
+  "pages": {
+    "/about": {
+      "views": 1,
+      "visits": 1
+    }
+  }
+}
