@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-01",
+  "host": "ode4ec.eu",
+  "sampleInterval": 1,
+  "pages": {
+    "/projects/ams/": {
+      "views": 4,
+      "visits": 3
+    },
+    "/": {
+      "views": 3,
+      "visits": 3
+    },
+    "/projects/ams/technology": {
+      "views": 1,
+      "visits": 0
+    }
+  }
+}
